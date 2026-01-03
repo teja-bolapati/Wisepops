@@ -1,0 +1,139 @@
+body
+{
+background-color: #B5B2AD;
+font-family: calibri;
+}
+
+header
+{
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: #B5B2AD;
+font-size: 20px;
+flex-direction: row;
+}
+.logo
+{
+padding: 0px 0px 0px 140px;
+}
+.headerdetails
+{
+gap: 10px;
+}
+
+.headerdetails select
+{
+font-size: 20px;
+background-color: #B5B2Ad;
+color:black;
+border: none;
+}
+
+.logins
+{
+color: black;
+display: flex;
+align-items:center;
+justify-content: space-between;
+gap: 10px;
+
+}
+
+.logins button
+{
+background-color: #DFFE99;
+height:35px;
+font-size: 15px;
+width:auto;
+padding: 0px 10px;
+border: none;	
+border-radius: 5px;
+}
+.logins a
+{
+color: black;
+text-decoration: none;
+font-family: calibri;
+}
+
+.main
+{
+display:flex;
+align-items: center;
+justify-content: space-between;
+margin-top: 120px;
+margin:50px;
+padding: 0px 0px 0px 100px;
+}
+.popup
+{
+background-color: #46453E;
+width:70px;
+height:30px;
+justify-content: center;
+align-items:center;
+display: flex;
+border-radius: 20px;
+padding: 0px 10px 1px 0px;
+color:white;
+margin: 0px 0px 0px 0px;
+}
+
+.left-section h1
+{
+font-size: 50px;
+}
+.left-section button
+{
+background-color: #DFFE99;
+height:35px;
+font-size: 15px;
+width:auto;
+padding: 0px 10px;
+border: none;	
+border-radius: 5px;
+}
+
+.left-section a
+{
+margin: 0px 0px 0px 15px;
+}
+
+.right-section
+{
+width: 540px;
+height:500px;
+background-image: url(background.jpg);
+border: solid;
+border-color: White;
+border-radius: 20px;
+border-width: 2px;
+padding: 10px;
+display : flex;
+margin: 10px 320px 0px 0px;
+}
+.container
+{
+wdith:200px;
+height:200px;
+background-color: white;
+}
+
+.search
+{
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
